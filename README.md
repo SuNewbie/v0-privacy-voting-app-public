@@ -14,7 +14,7 @@ Any changes you make to your deployed app will be automatically pushed to this r
 
 Your project is live at:
 
-**[https://vercel.com/wajalmiiea-4127s-projects/v0-privacy-voting-app](https://vercel.com/wajalmiiea-4127s-projects/v0-privacy-voting-app)**
+https://v0-privacy-voting-app.vercel.app/proposals
 
 ## Build your app
 
